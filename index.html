@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Читалка — Таинственная находка</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="reader-layout">
+    <!-- Левая часть: область чтения -->
+    <main id="reader" class="reader-area">
+      <article class="book-page">
+        <header class="book-header">
+          <span class="chapter-label">Глава 1</span>
+          <h1 class="chapter-title">Таинственная находка</h1>
+        </header>
+
+        <div id="book-text" class="book-text">
+          <p>
+            Приключение начинается обычным вечером в черте поселения по имени Маленький Икот,
+            где Эрник Безриков — скромный и наивный местный кузнец, по несчастью обладал любопытством,
+            превосходящим его благоразумие. Говорят, в своём беспокойном гении он был до того безрассуден,
+            что нередко спрашивал, чем заняты звёзды над нами. И вот однажды, после долгого дня работы,
+            сидя у костра и глядя в изумрудное небо, он увидел самое любопытное зрелище своей жизни.
+          </p>
+          <p>
+            Падающая звезда уронила в его сад нечто сияющее и загадочное. Поначалу Эрник задумался,
+            не продукт ли это его переутомлённого воображения, но наутро он обнаружил странное устройство,
+            покрытое символами, от которых голова идёт кругом. Переминаясь с ноги на ногу, он посмотрел
+            на него и подумал: «Пожалуй, в этот раз моё любопытство зашло слишком далеко».
+          </p>
+          <p>
+            Аппарат включился, и голос, исходивший из неизвестного устройства, предложил:
+            «Готовы ли вы к путешествию, Эрник Безриков?» Он проглотил и ответил: «Я… готов»,
+            удивляясь сноровке, которой он и сам не ожидал.
+          </p>
+          <p>
+            Аппарат подтвердил выбор, и тут же заполнил кабину золотистым светом. Эрник ощутил странное
+            ощущение его страха, скатывающегося в нежное волнение, а затем в несдерживаемое любопытство.
+            Его ступни отчалили от земли его родного города, взлетев выше и выше, пока Икот не стал
+            не более чем искоркой в огромной тьме космоса.
+          </p>
+          <p>
+            В этом стремительном путешествии Эрник видел звёзды близко и ярко, как никогда прежде.
+            Он летел на скорости, скорее ощущаемой, чем видимой. Он видел миры, самое понятие о которых
+            развергло бы мозг менее подготовленного путешественника на тысячи кусочков, как кирпич.
+          </p>
+          <p>
+            Каждый пейзаж в этом путешествии по звёздам был как картина, которой он сначала любовался,
+            затем проникал туда, где ещё никто не бывал. С каждым очередным чудом он осознавал,
+            насколько велик и неудержим этот Вселенский океан. Вокруг него вихрили звёзды, планеты
+            и галактики, заставляя его чувствовать себя ребёнком, первым разом влюблённым в свою игрушку.
+          </p>
+          <p>
+            На протяжении всего этого Эрник казался прозрачным и неподвижным, точно был именно таким.
+            Астральные кинжалы, бесконечные пустоши космоса, всемогущие планеты — они все превращались
+            из гигантов в маленьких гномиков, а затем вновь в гигантов — всё в руках трактовщика звёзд,
+            Эрника Безрикова.
+          </p>
+        </div>
+
+        <footer class="page-footer">123 / 768</footer>
+      </article>
+
+      <button id="sidebar-toggle" class="sidebar-toggle" type="button" title="Скрыть или показать панель" aria-label="Скрыть или показать панель настроек">
+        ›
+      </button>
+    </main>
+
+    <!-- Правая часть: панель регистрации и настроек -->
+    <aside id="sidebar" class="sidebar">
+      <section class="auth-section">
+        <h2>Регистрация / вход</h2>
+        <p class="auth-subtitle">Чтобы сохранить настройки</p>
+
+        <form id="auth-form" class="auth-form" onsubmit="return false;">
+          <label class="field-row">
+            <span class="field-label">Имя:</span>
+            <input id="user-name" type="text" placeholder="">
+          </label>
+          <label class="field-row">
+            <span class="field-label">Email:</span>
+            <input id="user-email" type="email" placeholder="">
+          </label>
+          <label class="field-row">
+            <span class="field-label">Пароль:</span>
+            <input id="user-password" type="password" placeholder="">
+          </label>
+
+          <button id="login-btn" class="login-btn" type="button">Войти</button>
+        </form>
+      </section>
+
+      <section class="settings-section">
+        <h2>Настройки</h2>
+
+        <label class="setting-row">
+          <span class="setting-label">Шрифт:</span>
+          <select id="font-family" class="setting-select">
+            <option value="Verdana, sans-serif" selected>Verdana</option>
+            <option value="Arial, sans-serif">Arial</option>
+            <option value="Georgia, serif">Georgia</option>
+            <option value="'Times New Roman', serif">Times New Roman</option>
+            <option value="'Courier New', monospace">Courier New</option>
+            <option value="'Trebuchet MS', sans-serif">Trebuchet MS</option>
+          </select>
+        </label>
+
+        <label class="setting-row">
+          <span class="setting-label">Размер:</span>
+          <input id="font-size" class="setting-number" type="number" min="10" max="42" value="16">
+          <span class="setting-unit">px</span>
+        </label>
+
+        <label class="setting-row">
+          <span class="setting-label">Цвет:</span>
+          <input id="text-color" class="setting-color" type="color" value="#1f2937">
+        </label>
+
+        <label class="setting-row">
+          <span class="setting-label">Интервал:</span>
+          <input id="line-height" class="setting-range" type="range" min="1.1" max="2.6" step="0.1" value="1.5">
+        </label>
+
+        <div class="setting-row">
+          <span class="setting-label">Цвет фона:</span>
+          <div class="bg-swatches" role="group" aria-label="Цвет фона читалки">
+            <button class="swatch active" type="button" data-bg="#ffffff" data-text="#1f2937" style="background-color: #ffffff;" title="Белый" aria-label="Белый фон"></button>
+            <button class="swatch" type="button" data-bg="#f5e6d0" data-text="#3b2f2f" style="background-color: #f5e6d0;" title="Кремовый" aria-label="Кремовый фон"></button>
+            <button class="swatch" type="button" data-bg="#70757a" data-text="#f8fafc" style="background-color: #70757a;" title="Серый" aria-label="Серый фон"></button>
+            <button class="swatch" type="button" data-bg="#0d0d0d" data-text="#f1f5f9" style="background-color: #0d0d0d;" title="Тёмный" aria-label="Тёмный фон"></button>
+          </div>
+        </div>
+      </section>
+    </aside>
+  </div>
+
+  <!-- Всплывающее окно для кнопки «Войти» -->
+  <div id="popup" class="popup-overlay" hidden>
+    <div class="popup-box" role="dialog" aria-modal="true" aria-labelledby="popup-title">
+      <button id="popup-close-x" class="popup-close-x" type="button" aria-label="Закрыть">×</button>
+      <h3 id="popup-title">Вход выполнен!</h3>
+      <p id="popup-message">Ваши настройки читалки успешно сохранены.</p>
+      <button id="popup-close-btn" class="login-btn" type="button">Понятно</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
